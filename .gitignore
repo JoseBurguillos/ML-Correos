@@ -1,0 +1,22 @@
+# Secretos: contraseña de aplicación de Gmail
+.env
+
+# Datos: tus correos reales y el modelo entrenado
+datos/
+*.csv
+*.pkl
+*.joblib
+
+# Entorno virtual
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor / sistema
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
